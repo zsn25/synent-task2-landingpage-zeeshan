@@ -15,7 +15,36 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header class="site-header"></header>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#hero" class="logo" aria-label="FocusNest home">
+        <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#7c5cff" />
+          <path d="M9 21c3-7 11-7 14 0" stroke="#22d3ee" stroke-width="3" fill="none" stroke-linecap="round" />
+          <circle cx="16" cy="12" r="3" fill="#fff" />
+        </svg>
+        <span>FocusNest</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn-primary nav-cta">Get started</a>
+      </nav>
+    </div>
+  </header>
 
   <main id="main">
     <section id="hero" class="hero"></section>
