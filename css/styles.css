@@ -769,3 +769,132 @@ body.nav-open {
     transform: scale(1.04);
   }
 }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-top: var(--s6);
+  background: #0b0c19;
+}
+
+.footer-grid {
+  display: grid;
+  gap: var(--s5);
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.footer-brand {
+  grid-column: 1 / -1;
+}
+
+.footer-brand p {
+  max-width: 320px;
+  margin-block: var(--s3);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.socials {
+  display: flex;
+  gap: var(--s2);
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.socials a:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.footer-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--s3);
+}
+
+.footer-col ul {
+  display: grid;
+  gap: var(--s2);
+}
+
+.footer-col a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: var(--text);
+}
+
+.footer-bottom {
+  margin-top: var(--s5);
+  padding-block: var(--s4);
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+}
+
+/* ---------- Polish & accessibility ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: var(--header-h);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.btn:focus-visible {
+  border-radius: var(--r-pill);
+}
+
+/* Scroll reveal — only hides content when JS is running.
+   Uses the separate `translate` property so it never fights hover/scale transforms. */
+.js .reveal {
+  opacity: 0;
+  translate: 0 24px;
+  transition: opacity 0.6s ease, translate 0.6s ease, transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  translate: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    translate: none;
+  }
+}
