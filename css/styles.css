@@ -1,0 +1,98 @@
+/* =========================================================
+   FocusNest — landing page styles (mobile-first)
+   ========================================================= */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --bg: #0f1020;
+  --surface: #181a33;
+  --surface-2: #20234a;
+  --border: rgba(164, 168, 209, 0.16);
+  --text: #eef0ff;
+  --muted: #a4a8d1;
+  --primary: #7c5cff;
+  --primary-hover: #6a47ff;
+  --accent: #22d3ee;
+  --gradient: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+
+  --r: 16px;
+  --r-sm: 10px;
+  --r-pill: 999px;
+
+  --s1: 0.25rem;
+  --s2: 0.5rem;
+  --s3: 1rem;
+  --s4: 1.5rem;
+  --s5: 2.5rem;
+  --s6: 4rem;
+
+  --header-h: 68px;
+  --shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.6);
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+}
+
+/* ---------- Layout helpers ---------- */
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
