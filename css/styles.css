@@ -534,3 +534,238 @@ body.nav-open {
     transform: none;
   }
 }
+
+.section-alt {
+  background: linear-gradient(180deg, transparent, rgba(24, 26, 51, 0.6) 20%, rgba(24, 26, 51, 0.6) 80%, transparent);
+}
+
+/* ---------- How it works ---------- */
+.steps {
+  position: relative;
+  display: grid;
+  gap: var(--s5);
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  max-width: 340px;
+  margin-inline: auto;
+}
+
+.step-num {
+  position: relative;
+  z-index: 1;
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--s3);
+  font-size: 1.3rem;
+  font-weight: 800;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--primary);
+  box-shadow: 0 0 0 6px rgba(124, 92, 255, 0.12);
+}
+
+.step h3 {
+  font-size: 1.15rem;
+  margin-bottom: var(--s2);
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s4);
+  }
+
+  /* connector line behind the numbers */
+  .steps::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    left: 16.66%;
+    right: 16.66%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    opacity: 0.5;
+  }
+}
+
+/* ---------- Testimonials ---------- */
+.testimonial-grid {
+  display: grid;
+  gap: var(--s4);
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s4);
+}
+
+.testimonial blockquote {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #7c5cff, #c084fc);
+}
+
+.avatar-2 {
+  background: linear-gradient(135deg, #22d3ee, #3b82f6);
+}
+
+.avatar-3 {
+  background: linear-gradient(135deg, #f472b6, #fb923c);
+}
+
+.person-name {
+  font-weight: 700;
+}
+
+.person-meta {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+@media (min-width: 1024px) {
+  .testimonial-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Pricing ---------- */
+.pricing-grid {
+  display: grid;
+  gap: var(--s4);
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+.plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--s5) var(--s4);
+}
+
+.plan h3 {
+  font-size: 1.2rem;
+  margin-bottom: var(--s2);
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s1);
+  margin-bottom: var(--s2);
+}
+
+.amount {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.per,
+.plan-desc {
+  color: var(--muted);
+}
+
+.plan-desc {
+  margin-bottom: var(--s4);
+}
+
+.plan-features {
+  display: grid;
+  align-content: start;
+  gap: var(--s3);
+  margin-bottom: var(--s5);
+  flex: 1;
+}
+
+.plan-features li {
+  position: relative;
+  padding-left: 1.75rem;
+  font-size: 0.95rem;
+}
+
+.plan-features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: rgba(34, 211, 238, 0.15)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%2322d3ee' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 70% no-repeat;
+}
+
+.plan-cta {
+  width: 100%;
+}
+
+.plan-featured {
+  border-color: transparent;
+  background:
+    linear-gradient(var(--surface-2), var(--surface-2)) padding-box,
+    var(--gradient) border-box;
+  border: 2px solid transparent;
+  box-shadow: 0 30px 60px -30px rgba(124, 92, 255, 0.7);
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0.3rem 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #0f1020;
+  background: var(--gradient);
+  border-radius: var(--r-pill);
+}
+
+@media (min-width: 1024px) {
+  .pricing-grid {
+    max-width: none;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+
+  .plan-featured {
+    transform: scale(1.04);
+  }
+}
