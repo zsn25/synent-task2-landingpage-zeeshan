@@ -28,6 +28,14 @@ function initNav() {
     if (event.target.closest('a')) setOpen(false);
   });
 
+  // Keyboard users: close the menu once focus leaves it (and the toggle),
+  // so a focused element is never hidden underneath the open panel.
+  document.addEventListener('focusin', (event) => {
+    if (isOpen() && !menu.contains(event.target) && !toggle.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && isOpen()) {
       setOpen(false);
