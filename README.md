@@ -3,7 +3,7 @@
 > **Synent Technologies Web Development Internship · Task 2 (Basic level)**
 > A fully responsive landing page for *FocusNest*, a fictional study-planner app, built with plain HTML, CSS and a little JavaScript.
 
-**🔗 Live demo:** _coming soon (Vercel)_
+**🔗 Live demo:** https://synent-task2-landingpage-zeeshan.vercel.app
 
 ![FocusNest desktop view](screenshots/desktop.png)
 
@@ -64,7 +64,7 @@ synent-task2-landingpage-zeeshan/
 No build step is needed.
 
 ```bash
-git clone https://github.com/<your-username>/synent-task2-landingpage-zeeshan.git
+git clone https://github.com/zsn25/synent-task2-landingpage-zeeshan.git
 cd synent-task2-landingpage-zeeshan
 # open index.html in a browser, or serve it:
 npx serve .
